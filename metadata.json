@@ -1,0 +1,6 @@
+{
+  "name": "SmritiCare",
+  "description": "AI-Based Cognitive Gaming and Memory Assistance Platform for elderly dementia care and family caregivers in India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
